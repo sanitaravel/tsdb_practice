@@ -1,0 +1,137 @@
+# .gitignore for a Python + Docker project (TSDB)
+# Keep local data, virtualenvs, caches, logs, and secrets out of git.
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+*.egg-info/
+*.egg
+*.whl
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+coverage.xml
+nosetests.xml
+*.cover
+.hypothesis/
+
+# Type checkers
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+venv.bak/
+env.bak/
+
+# Jupyter
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Editor temp files
+*~
+*.swp
+*.swo
+*.bak
+*.orig
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Logs
+logs/
+*.log
+*.out
+*.err
+
+# Local settings, secrets and credentials
+.env
+*.env
+local_settings.py
+credentials.json
+secrets.json
+secrets/
+*.pem
+*.key
+*.crt
+
+# Database files (local development)
+mysql_data/
+mysql_data/**
+*.sqlite3
+*.db
+*.sqlite
+*.sql
+*.dump
+*.sql.gz
+
+# InfluxDB 3 / influxd3 runtime data
+.influxdb3/
+.influxdb3/**
+.influxdb3-ui/
+.influxdb3-ui/**
+
+# Docker
+# Ignore compose override and local docker files that often contain secrets
+docker-compose.override.yml
+docker-compose.*.local.yml
+compose.override.yml
+.docker/
+docker-compose.override.*
+
+# Docker volumes / runtime data
+volumes/
+
+# Sphinx
+docs/_build/
+
+# Build artifacts
+__pypackages__/
+*.egg-info/
+build/
+dist/
+
+# Misc
+.cache/
+__pycache__/
+
