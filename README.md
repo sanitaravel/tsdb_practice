@@ -131,3 +131,20 @@ python benchmark.py --mode both --points 5000 --batch-size 50
 The `benchmark.py` script writes synthetic `climate` readings into the
 target database and prints throughput statistics. For reliable results,
 make sure the containers are started and credentials are set in `.env`.
+
+## Orchestrated runs and plotting
+
+Use `scripts/run_benchmarks.py` to run the benchmark against multiple DBs
+and append results to a CSV in `results/`:
+
+```bash
+python scripts/run_benchmarks.py --db influx,mysql --points 100000 --batch-size 100 --output results/benchmark_results.csv
+```
+
+After you have CSV results in `results/`, generate plots with:
+
+```bash
+python scripts/plot_results.py --input results/*.csv --output plots/ --plots throughput,latency
+```
+
+Generated PNGs will be written to the `plots/` directory.

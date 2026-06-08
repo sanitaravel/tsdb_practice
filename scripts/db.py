@@ -3,8 +3,8 @@ from pathlib import Path
 from dotenv import load_dotenv
 from influxdb_client_3 import InfluxDBClient3, write_client_options, SYNCHRONOUS
 
-# Load .env placed next to this file (if present)
-_DOTENV_PATH = Path(__file__).resolve().parent / ".env"
+# Load .env placed at the project root (one level above this file)
+_DOTENV_PATH = Path(__file__).resolve().parents[1] / ".env"
 load_dotenv(dotenv_path=_DOTENV_PATH)
 
 # Default write options (synchronous)

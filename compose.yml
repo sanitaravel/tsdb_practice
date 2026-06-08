@@ -31,10 +31,10 @@ services:
     command: ["--mode=admin"]
 
   mysql:
-    image: mysql:8.0
+    image: mysql:8.0.46
     container_name: tsdb-mysql
     ports:
-      - "3306:3306"
+      - "3307:3306"
     environment:
       MYSQL_ROOT_PASSWORD: "${MYSQL_ROOT_PASSWORD:-bench_root_pwd}"
       MYSQL_DATABASE: "${MYSQL_DATABASE:-benchmark}"
